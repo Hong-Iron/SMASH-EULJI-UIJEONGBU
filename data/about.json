@@ -1,0 +1,34 @@
+{
+ "region": "경기 의정부시 자금동",
+ "nameEn": "Eulji University Uijeongbu Campus",
+ "added": "2026-12-11",
+ "rank": 398,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "KYUNGMIN",
+   "campus": "경민대학교",
+   "km": 2.7
+  },
+  {
+   "code": "SHINHAN",
+   "campus": "신한대학교 의정부캠퍼스",
+   "km": 4.9
+  },
+  {
+   "code": "KDU-YANGJU",
+   "campus": "경동대학교 메트로폴캠퍼스",
+   "km": 6.6
+  },
+  {
+   "code": "YEWON-YANGJU",
+   "campus": "예원예술대학교 경기드림캠퍼스",
+   "km": 10.5
+  },
+  {
+   "code": "KBU",
+   "campus": "한국성서대학교",
+   "km": 11.6
+  }
+ ]
+}
